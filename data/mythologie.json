@@ -1,6 +1,6 @@
 [
   {
-   "question": "Que signifie le nom "Kukulcán" dans la mythologie maya ?",
+   "question": "Que signifie le nom Kukulcán dans la mythologie maya ?",
    "choices": ["Dieu du Soleil", "Dieu de la Pluie", "Serpent à plumes", "Dieu du maïs"],
    "answer": 2,
    "category": "Mythologie",
@@ -10,7 +10,7 @@
    "question": "Dans la myhtologie grecque, qui a tué le Minotaure ?", 
    "choices": ["Héraclès", "Ulysse", "Thésée", "Persée"],
    "answer": 2,
-   "category": "Mythologie"",
+   "category": "Mythologie",
    "difficulty": "medium"
   },
   {
