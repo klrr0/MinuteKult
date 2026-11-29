@@ -12,5 +12,19 @@
     "answer": 3,
     "category": "Cinéma",
     "difficulty": "easy"
+  },
+  {
+   "question": "Dans quel film Louis de Funès interprète t il le personnage de Don Salluste ?",
+   "choices": ["La Folie des grandeurs", "Le Corniaud", Les aventures de Rabbi Jacob", "La Grande Vadrouille"],
+   "answer": 0,
+   "category": "Cinéma",
+   "difficulty": "medium"
+  },
+  {
+   "question": "[STAR WARS] Quel est le nom du maître Jedi de Luke Skywalker sur Dagobah ?",
+   "choices": ["Obi-Wan Kenobi", "Mace Windu", "Yoda", "Qui-Gon Jinn"],
+   "answer": 2,
+   "category": "Cinéma",
+   "difficulty": "easy"
   }
 ]
